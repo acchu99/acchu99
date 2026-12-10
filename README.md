@@ -1,16 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=110&section=header" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,100:0969da&height=110&section=header" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,100:0969da&height=110&section=header" alt="Ashwin Balasubramanian" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=50&lines=Applied+AI+Engineer;ML+Engineer;Agentic+Development;Software+Architecture;Agents+%C2%B7+Prompts+%C2%B7+Infra;DL+tinkerer+by+habit;AI+builder+by+obsession" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=0969DA&center=true&vCenter=true&width=720&height=50&lines=Applied+AI+Engineer;ML+Engineer;Agentic+Development;Software+Architecture;Agents+%C2%B7+Prompts+%C2%B7+Infra;DL+tinkerer+by+habit;AI+builder+by+obsession" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=0969DA&center=true&vCenter=true&width=720&height=50&lines=Applied+AI+Engineer;ML+Engineer;Agentic+Development;Software+Architecture;Agents+%C2%B7+Prompts+%C2%B7+Infra;DL+tinkerer+by+habit;AI+builder+by+obsession" alt="Applied AI Engineer, ML Engineer, Agentic Development, Software Architecture, Agents, Prompts, Infra" />
-</picture>
+<img src="assets/header.jpg" alt="tokens in, magic out — teaching sand to think" width="100%" />
 
 # Hi, I'm Ashwin Balasubramanian
 
