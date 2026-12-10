@@ -96,8 +96,6 @@ Agent-native engineering: architecture, guardrails, and review gates that let AI
 | **MacroSense AI** | In progress · Feb 2026 – Present | Multi-tenant SaaS health platform: provider-agnostic AI routing, enterprise RBAC, Postgres RLS, Langfuse observability, Fitbit OAuth 2.0 PKCE with encrypted token storage, resumable 90-day Inngest backfill, cache-first food search, and privacy-focused data export and deletion. | Next.js, React, Supabase, Inngest, Vercel AI SDK, Anthropic, OpenAI, Langfuse, Fitbit API | [Portfolio](https://www.ashwinbala.com/) |
 | **BioCAD** | Research · Aug–Dec 2023 | ASU × Mayo Clinic joint medical imaging research. Unified deep learning pipeline across CheXpert, ChestX-ray14, MIMIC, VinDr-CXR, and ChestX-Det to classify, localize, and segment chest X-rays. Student-teacher contrastive learning with cyclic pretraining to mitigate catastrophic forgetting. ConvNeXt (classification), Faster R-CNN-ResNet (localization), UNet-Swin (segmentation). AUC 0.7348 on ChestX-ray14, mAP 0.115 on VinDr-CXR, Dice 0.4711 on ChestX-Det. 2× A100 GPUs. | PyTorch, TensorFlow, Python, CUDA | [Poster](https://drive.google.com/file/d/1k9IEWwV--laNQxXH9KADFisDp0vlWhtq/view?usp=sharing) |
 
-Public gist: [llm-faq-chatbot-challenge.md](https://gist.github.com/acchu99/924c44fc9aeac09b85a07ae431a1bea0)
-
 ---
 
 ## Experience
